@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
 
+Sitemap: https://yoondde.github.io/toolbox-website/sitemap.xml
